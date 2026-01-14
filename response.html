@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Response</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- RESPONSE PAGE -->
+  <div class="response-container fade-in">
+
+    <p class="response-dear">
+      Thank you for opening this
+    </p>
+
+    <h1 class="response-title">
+      Your response means a lot
+    </h1>
+
+    <p class="response-desc">
+      Choose the response that feels most comfortable for you.<br>
+      There is no pressure, only sincerity.
+    </p>
+
+    <div class="response-buttons">
+      <button onclick="selectResponse('yes')">
+        I would love to ☕
+      </button>
+
+      <button onclick="selectResponse('maybe')">
+        Let me see my schedule
+      </button>
+
+      <button onclick="selectResponse('no')">
+        I appreciate the invitation
+      </button>
+    </div>
+
+    <p id="finalMessage" class="final-message hidden"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

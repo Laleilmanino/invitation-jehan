@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exclusive Invitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- OPENING -->
+  <div class="gate" id="gate">
+    <p class="gate-text">
+      A simple invitation,<br>
+      designed for a meaningful moment.
+    </p>
+    <button class="gate-btn" onclick="openGate()">
+      Open Invitation
+    </button>
+  </div>
+
+  <!-- MAIN INVITATION -->
+  <!-- MAIN INVITATION -->
+<div class="content hidden" id="content">
+
+  <p class="dear">Dear</p>
+  <h1 id="guestName">M. Jehan Syahidin Amrillah</h1>
+
+  <p class="message">
+    I would like to invite you to spend a calm and pleasant moment<br>
+    at a place that has recently become a highlight in Kediri.
+  </p>
+
+  <h2 class="place">Cold N Brew</h2>
+
+  <p class="date-time">
+    Saturday, 17 January 2026<br>
+    19:00 WIB
+  </p>
+
+  <p class="closing">
+    If you are willing,<br>
+    I would be honored to share this moment with you.
+  </p>
+
+  <!-- ✅ TOMBOLNYA DI SINI -->
+  <button class="accept-btn" onclick="goToResponse()">
+  Accept the Invitation
+</button>
+
+
+</div>
+
+    <!-- RESPONSE -->
+    <div class="response hidden" id="responseBox">
+      <p class="response-title">Your Response</p>
+
+      <button onclick="selectResponse('yes')">I would love to ☕</button>
+      <button onclick="selectResponse('maybe')">Let me see my schedule</button>
+      <button onclick="selectResponse('no')">I appreciate the invitation</button>
+    </div>
+
+    <p class="final-message hidden" id="finalMessage"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
